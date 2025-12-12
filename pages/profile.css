@@ -1,0 +1,95 @@
+/* profile.css */
+
+/* ===== General Page Styling ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+/* ===== Container ===== */
+.profile-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== Profile Sections ===== */
+.profile-card {
+    text-align: center;
+}
+
+.profile-img {
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.username {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.email {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.info-section h3 {
+    margin-bottom: 10px;
+    color: #0984e3;
+    border-left: 4px solid #0984e3;
+    padding-left: 10px;
+}
+
+.info-section ul {
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+}
+
+.info-section li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* ===== Action Buttons ===== */
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background: #0984e3;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #086cd1;
+}
+
+.edit-btn {
+    background: #00b894;
+}
+
+.edit-btn:hover {
+    background: #00a383;
+}
+
+
+.profile-card a {
+    color: #0984e3;
+    text-decoration: none;
+}
+
+.profile-card a:hover {
+    text-decoration: underline;
+}
